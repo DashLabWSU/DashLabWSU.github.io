@@ -858,6 +858,10 @@ a:hover {
   border-radius: 14px;
 }
 
+.person-photo-small[src$="/people/Subiksha.jpeg"] {
+  object-position: center top;
+}
+
 .person-photo-large {
   max-width: 240px;
   margin-bottom: 1rem;
